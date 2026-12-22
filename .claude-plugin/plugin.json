@@ -1,0 +1,11 @@
+{
+  "name": "deepling",
+  "displayName": "Deepling",
+  "version": "1.0.0",
+  "description": "Persönliches Führungskräfte-Coaching mit deinem Deepling-Profil: Claude coacht dich nach deinem Profil, deinen früheren Gesprächen und deinen offenen Vorhaben und hält neue Erkenntnisse bei Deepling fest.",
+  "author": { "name": "Deepling", "url": "https://deepling.de" },
+  "homepage": "https://deepling.de/claude",
+  "privacyPolicyUrl": "https://deepling.de/datenschutz",
+  "icon": ".claude-plugin/icon.png",
+  "license": "MIT"
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "deepling": {
+      "type": "http",
+      "url": "https://deepling.de/api/mcp"
+    }
+  }
+}
