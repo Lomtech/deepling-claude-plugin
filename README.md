@@ -1,4 +1,4 @@
-# Deepling für Claude
+# Deepling Coach für Claude
 
 Deepling ist ein persönlicher Coach für Führungskräfte. Aus einem Fragebogen erstellt Deepling ein Coach-Profil: wie du entscheidest, was dich unter Druck setzt, welche Art von Coaching dir hilft. Mit diesem Plugin coacht dich Claude nach deinem Deepling-Profil, kennt deine früheren Gespräche und deine offenen Vorhaben und hält neue Erkenntnisse bei Deepling fest. So bleibt der Coach in Claude, in der Deepling-App und in den Coach-Mails auf demselben Stand.
 

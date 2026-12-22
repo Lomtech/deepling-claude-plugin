@@ -1,7 +1,7 @@
 {
   "name": "deepling",
-  "displayName": "Deepling",
-  "version": "2.0.0",
+  "displayName": "Deepling Coach",
+  "version": "2.0.1",
   "description": "Persönliches Führungskräfte-Coaching mit deinem Deepling-Profil: Claude coacht dich nach deinem Profil, führt dich durch den Fragebogen und verwaltet dein Deepling-Konto.",
   "author": { "name": "Deepling", "url": "https://deepling.de" },
   "homepage": "https://deepling.de/claude",
