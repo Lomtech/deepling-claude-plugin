@@ -20,6 +20,10 @@ Enthalten sind der Skill `deepling-coaching` und der Connector `https://deepling
 | `zusage_speichern` | speichert ein konkretes Vorhaben |
 | `zusage_abschliessen` | schließt ein offenes Vorhaben ab |
 
+## Alle Funktionen
+
+Wer den Fragebogen in Claude ausfüllen, später neu beantworten, das Profil neu berechnen oder Konto-Einstellungen ändern möchte, verbindet zusätzlich den eigenen Connector `https://deepling.de/api/mcp/voll` (Client-ID und Schritte: https://deepling.de/claude). Der Skill erkennt ihn am Werkzeug `konto_status`.
+
 ## Daten
 
 Der Connector liest dein Deepling-Profil, deine Erinnerungen und offenen Vorhaben und schreibt neue Beobachtungen und Vorhaben in dein Deepling-Konto. Das Gespräch selbst verarbeitet Claude nach den Bedingungen von Anthropic. Deepling speichert aus dem Gespräch nur, was über die Werkzeuge zurückgeschrieben wird. Datenschutzerklärung: https://deepling.de/datenschutz (Abschnitt 5a). Anleitung: https://deepling.de/claude. Kontakt: kontakt@deepling.de.
